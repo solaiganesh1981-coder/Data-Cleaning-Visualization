@@ -1,30 +1,52 @@
-# Data-Cleaning-Visualization
+# Data Cleaning & Visualization Project
 
-Project Overview
+A beginner-friendly Python project that cleans a raw student dataset and visualizes useful patterns.
 
-This project focuses on cleaning raw datasets, handling data preprocessing, and performing data visualization using Python.
+## Features
+- Detects missing values
+- Removes duplicate records
+- Handles numeric outliers using the IQR method
+- Saves a cleaned CSV dataset
+- Creates bar chart, histogram, and correlation heatmap
 
-Objectives
+## Project Structure
+```text
+Data_Cleaning_Visualization_Project/
+├── raw_dataset.csv
+├── data_cleaning_visualization.py
+├── requirements.txt
+├── README.md
+├── PROJECT_REPORT.md
+└── outputs/
+    ├── cleaned_dataset.csv
+    ├── average_marks_by_department.png
+    ├── attendance_distribution.png
+    └── correlation_heatmap.png
+```
 
-- To clean raw data.
-- To preprocess the dataset.
-- To generate a cleaned dataset.
-- To explore and visualize data.
+## Requirements
+Python 3.9 or later.
 
-Files Included
+Install libraries:
+```bash
+pip install -r requirements.txt
+```
 
-- "raw_dataset.csv" – Original dataset.
-- "cleaned_dataset.csv" – Cleaned dataset.
-- "data_cleaning_visualization (1).py" – Python source code.
-- "PROJECT_REPORT.md" – Project report.
-- "requirements.txt" – Required Python libraries.
+## Run the Project
+```bash
+python data_cleaning_visualization.py
+```
 
-Tools Used
+The cleaned dataset and graphs will be saved in the `outputs` folder.
 
-- Python
-- Pandas
-- Data Visualization
+## Dataset
+`raw_dataset.csv` is a small illustrative sample dataset created for this project. It intentionally includes a missing value, a duplicate row, and an outlier so the cleaning steps can be demonstrated. It is not real student data.
 
-Conclusion
+## Methods
+- Missing values: filled with the median of each numeric column.
+- Duplicates: removed using `drop_duplicates()`.
+- Outliers: capped at the IQR lower and upper bounds.
+- Visualization: Matplotlib and Seaborn.
 
-This project provides practical experience in data cleaning, preprocessing, and data visualization.
+## Author
+Add your name and department here.
